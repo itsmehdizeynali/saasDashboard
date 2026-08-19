@@ -1,0 +1,47 @@
+
+.calendar-container .fc-header-toolbar{
+    @apply justify-between
+}
+
+.calendar-container .fc-header-toolbar .fc-toolbar-chunk button{
+    @apply bg-neutral-light transition-all border-none !rounded-md hover:bg-primary disabled:pointer-events-none flex items-center justify-center
+}
+.calendar-container .fc-header-toolbar .fc-toolbar-chunk{
+    @apply flex items-center justify-center max-lg:text-xs
+}
+.calendar-container .fc-header-toolbar .fc-button-group button{
+    @apply first:me-2 lg:w-8 w-7 lg:h-8 h-7 text-xs
+}
+.calendar-container .fc-header-toolbar .fc-toolbar-title{
+    @apply lg:text-xl text-md
+}
+.calendar-container .fc-header-toolbar .fc-toolbar-chunk{
+    @apply last:hidden
+}
+
+
+.calendar-container .fc-scrollgrid thead{
+    @apply hidden
+}
+
+.calendar-container .fc-scrollgrid  {
+  @apply border-neutral-light !border
+}
+.calendar-container .fc-scrollgrid td  {
+  @apply border-0
+}
+.calendar-container .fc-daygrid-body .fc-daygrid-day {
+  @apply cursor-pointer bg-transparent transition-all hover:bg-neutral-light
+}
+
+.calendar-container .fc-daygrid-body .fc-daygrid-day {
+  @apply cursor-pointer bg-transparent transition-all hover:bg-neutral-light border-neutral-light border-1
+}
+.calendar-container .fc-daygrid-body .fc-daygrid-day.fc-day-today{
+  @apply bg-primary-light
+}
+.calendar-container .fc-daygrid-body .fc-daygrid-day .fc-daygrid-day-frame{
+  @apply max-h-[71px] overflow-y-auto p-1 ;
+  scrollbar-width: none;
+-ms-overflow-style: none;
+}
