@@ -18,7 +18,19 @@ That said:
 
 ## Getting Started
 
-First, run the development server:
+First, install the dependencies:
+
+```bash
+npm i
+```
+
+Then, generate the Prisma client:
+
+```bash
+npx prisma generate
+```
+
+Finally, run the development server:
 
 ```bash
 npm run dev
